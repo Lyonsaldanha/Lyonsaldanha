@@ -64,67 +64,6 @@ Git • GitHub • Linux • VS Code
 * Improved data accuracy and reduced refresh time by 30%
 * Worked with distributed Spark environments for large-scale analytics
 
----
-
-## 🚀 Featured Projects
-
-### 📚 Semantic Book Recommender
-
-AI-powered recommendation engine that understands both genre and emotional tone.
-
-**Tech:** Python, ChromaDB, Hugging Face, Semantic Search
-
-**Highlights**
-
-* Natural language book discovery
-* Emotion-aware recommendations
-* Vector search implementation
-
----
-
-### ✍️ AI Blog Writer Agent
-
-Web application that generates complete blog articles using local LLMs.
-
-**Tech:** Python, FastAPI, Ollama, HTML, CSS, JavaScript
-
-**Highlights**
-
-* Multiple writing styles
-* Fully local AI execution
-* Zero data leakage architecture
-
----
-
-### 📈 Market Open India
-
-Real-time Indian stock market status tracker.
-
-**Tech:** Astro, JavaScript, HTML, CSS
-
-**Highlights**
-
-* NSE, BSE, and MSE tracking
-* 2026 holiday calendar
-* SEO-optimized architecture
-* Active real-user traffic
-
----
-
-### 🎥 YouTube Django Clone
-
-Full-stack video-sharing platform.
-
-**Tech:** Django, Python, SQLite, ImageKit
-
-**Features**
-
-* Authentication system
-* Video upload and streaming
-* Media storage integration
-* User dashboard
-
----
 
 ## 🏆 Certifications & Achievements
 
